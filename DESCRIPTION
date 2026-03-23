@@ -1,8 +1,8 @@
 Package: NADA2
 Type: Package
 Title: Data Analysis for Censored Environmental Data
-Version: 2.0.1
-Date: 2025-09-30
+Version: 2.0.2
+Date: 2026-03-23
 Authors@R: c(person("Paul", "Julian",role=c("aut","cre"),
             email="pauljulianphd@gmail.com"),
             person("Dennis", "Helsel",role=c("aut","cph"),
@@ -20,17 +20,17 @@ Description: Contains methods described by Dennis Helsel in
 License: MIT + file LICENSE
 Depends: R (>= 3.6), EnvStats (>= 2.4)
 Imports: grDevices, graphics, stats, utils, methods, fitdistrplus,
-        Kendall, multcomp, perm, survminer, mgcv, cenGAM, vegan, coin,
-        survival, NbClust
+        multcomp, survminer, mgcv, cenGAM, vegan, coin, survival,
+        NbClust
 Suggests: knitr, rmarkdown, bestglm, car, nlme, rms
 Encoding: UTF-8
 LazyLoad: yes
 LazyData: yes
-RoxygenNote: 7.2.3
+RoxygenNote: 7.3.3
 NeedsCompilation: no
-Packaged: 2025-09-30 17:37:01 UTC; PaulJulian
+Packaged: 2026-03-23 12:51:53 UTC; PaulJulian
 Author: Paul Julian [aut, cre],
   Dennis Helsel [aut, cph],
   Lopaka Lee [aut, cph]
 Repository: CRAN
-Date/Publication: 2025-09-30 18:00:02 UTC
+Date/Publication: 2026-03-23 13:20:02 UTC

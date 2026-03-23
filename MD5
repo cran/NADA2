@@ -1,4 +1,4 @@
-229c028f5cc9c547c952d5ab6cb15104 *DESCRIPTION
+079eb968dd867f67467de02b83899648 *DESCRIPTION
 7c508be3eb5a8297c76230cf0ecb1c56 *LICENSE
 5f1738860f4739fa364cda7508b5c94d *NAMESPACE
 7009766f4a9c854fa6545e41f7b81310 *NEWS.md
@@ -13,10 +13,10 @@ e552bec8a0eef73bcf9ad0e3ecf6022c *R/Example3.R
 eebc2c5e596e7c75ec87291e16a26417 *R/Gales_Creek.R
 d8905b6b03c926dbb97744e498f9c09e *R/Markers.R
 6808a4dd4668b71ecff30cb196578801 *R/NADA_All.R
-41a6ac5a5a832a2b2d31d06e9017220e *R/NADA_icmle.R
+691f8652be0b5edbbda61a92bbbd177a *R/NADA_icmle.R
 d94cc672c1b4099dad2216e71cf742c1 *R/NADA_ken.R
-56162a666da80a7fdb072d6914d6a31a *R/NADA_ros.R
-5ea80d50eb722510fc7bf896c27fd7d1 *R/NADA_summary.R
+8063da765bcf487049c5ac686c39e781 *R/NADA_ros.R
+0a4f4fdf3a6d566253d13787d2c805ce *R/NADA_summary.R
 af3c65cf3011f3c7e1cacdeac160b21c *R/PbHeron.R
 aedbc9f658b2c3769a5d1cda8934d554 *R/Pollen_Thia.R
 ec8e425c33c278a6e4a98f988457b020 *R/ROSci.R
@@ -66,7 +66,7 @@ fc067cabc994d273f8c52987213de0dd *R/uscore.R
 525a564fdf5dca8406c4ec1a77d3bcfc *R/uscores.R
 5f2d3e555954a79b7be46abf0f8e2a24 *R/uscoresi.R
 88b9f5bef668fb660d3c1aecd351a0c2 *README.md
-e571acddd7df351ef80e2f46c9498721 *build/partial.rdb
+d54042561b90aafd8a9a202ea63e1e4b *build/partial.rdb
 2aad90483b791bdb0e4d3a1d8cab182f *data/Brumbaugh.rda
 c673bffb61f1ca499659ef164a2be8a0 *data/Cadmium.rda
 1e12b8bdf9df31652e44d374229c4b05 *data/CuZn.rda
@@ -92,9 +92,9 @@ c48b82fc26861dad330e78ac37981bce *man/CuZn.Rd
 ab0959e6c23de686ad2481d45a405ab5 *man/Example2.Rd
 0c09a6f9133706a23807dde7c8ee8582 *man/Example3.Rd
 fd80b0c2e84043cc5d95a72e87c0bde5 *man/Gales_Creek.Rd
-7b4850467ff8673e7b49a71534655423 *man/MLEintvl.Rd
+12f992538068d7997581bddd59cbfeea *man/MLEintvl.Rd
 72bddbdc316d9260148abab0477422c8 *man/Maclist.Rd
-8c1f7ffaa798dffb52f0af87346a67ff *man/Macmat.Rd
+8f342b6b86b24edd578d416d54f80d3c *man/Macmat.Rd
 9a83000ff82ed05a74ff9f452e19933d *man/NADAList.Rd
 57e7ffe709cf21a14defc4e8846947d9 *man/NADAprobs.Rd
 c6e4a586de110da20834e90fb2a5e11a *man/PbHeron.Rd
@@ -146,8 +146,8 @@ d7eb96838911e324e4d3af91d9035e33 *man/cfit.Rd
 0c364927d98f367dce586273cf5ab8c6 *man/equivalent_n.Rd
 c43b2e2adb35682f59180f217f6bbb4b *man/figures/logo.png
 de622b251851fc2010077c7907e576c3 *man/hc_ppoints.Rd
-ef37fce14803e0a32ac4699db0b5d945 *man/hc_ppoints_cen.Rd
-60c8873030ced81d69305d0271ed59b8 *man/hc_ppoints_uncen.Rd
+4c1090a0f23f0506eaceeb3ba6a9e90d *man/hc_ppoints_cen.Rd
+5c4514ad6b11885d70e2839c410c3460 *man/hc_ppoints_uncen.Rd
 e60bd79279eb22a33e34207c57c82d79 *man/kenplot.Rd
 6ac5fc27dac724d13e18d8786e9c9137 *man/markers.Rd
 ce6726839e46af29ded825f6e2654845 *man/ordranks.Rd
